@@ -9,6 +9,7 @@ Currently if a user enters a complicated expression, the web worker will hang. A
 * After clicking step button, the button should disappear immediately.
 * Integration steps should be cached for integration card, as steps for it just redoes the same calculation.
 * Revive variable choose functionality. E.g.: integrate x+y, should compute $\int x+y \mathrm{d}x$ by default but allows user to choose $\int x+y \mathrm{d}y$
+* Mathlive keyboard sometimes doesn't show. This is a random behavior happens on my Firefox and Brave on Ubuntu.
 ## Code refactor
 * `BetaCard` template is a mess.
 * Upstream latex patch.
